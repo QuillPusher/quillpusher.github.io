@@ -5,6 +5,7 @@ entries:
 
   - title: My personal skills repository
     entries:
+      - title: <a href='https://github.com/QuillPusher/skills/tree/main/oss-writing-style'>OSS Writing Stlye</a>
       - title: <a href='https://github.com/QuillPusher/skills/tree/main/anything-to-html'>Anything to HTML</a>
       - title: <a href='https://github.com/QuillPusher/skills/tree/main/provenance-html-report'>AI Docs Provenance Report</a>
       
