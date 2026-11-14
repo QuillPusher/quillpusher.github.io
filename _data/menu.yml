@@ -3,7 +3,11 @@
 
 entries:
 
-  - title: My personal skills repository
+  - title: My personal writing style guide
+    entries:
+      - title: <a href='https://github.com/QuillPusher/oss-writing-style-guide'>Technical Writing Stlye Guide</a>
+
+  - title: My personal AI agent skills
     entries:
       - title: <a href='https://github.com/QuillPusher/skills/tree/main/oss-writing-style'>OSS Writing Stlye</a>
       - title: <a href='https://github.com/QuillPusher/skills/tree/main/anything-to-html'>Anything to HTML</a>
