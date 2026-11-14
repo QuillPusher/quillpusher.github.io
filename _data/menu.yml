@@ -13,7 +13,7 @@ entries:
       - title: <a href='https://github.com/QuillPusher/skills/tree/main/anything-to-html'>Anything to HTML</a>
       - title: <a href='https://github.com/QuillPusher/skills/tree/main/provenance-html-report'>AI Docs Provenance Report</a>
       
-  - title: Open Source Contributions
+  - title: Open source contributions
     entries:
       - title: Codebase Revamp <a href='https://root.cern/doc/v630/group__roofit__dev__docs__ad.html'>Tutorial</a> for Root/RooFit (<a href='https://github.com/root-project/root/pull/14018'>PR14018</a>)      
       - title: Doxygen <a href='https://cppinterop.readthedocs.io/en/latest/build/html/index.html'>Documentation</a>  for CppInterOp (<a href='https://github.com/compiler-research/CppInterOp/pull/85'>PR85</a>)
