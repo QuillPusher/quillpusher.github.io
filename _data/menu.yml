@@ -13,10 +13,10 @@ entries:
 
   - title: My personal AI agent skills
     entries:
-  - title: <a href='https://github.com/QuillPusher/skills/tree/main/oss-writing-style'>OSS Writing Style — Implement Style Guidelines</a>
-  - title: <a href='https://github.com/QuillPusher/skills/tree/main/anything-to-html'>Anything to HTML — Simplified Explainers</a>
-  - title: <a href='https://github.com/QuillPusher/skills/tree/main/provenance-html-report'>Provenance Report — Simplified Review of AI-Generated Documents</a>
-  - title: <a href='https://github.com/QuillPusher/skills/tree/main/tldr'>TL;DR — Catch Up on AI Agent Threads</a>    
+      - title: <a href='https://github.com/QuillPusher/skills/tree/main/oss-writing-style'>OSS Writing Style — Implement Style Guidelines</a>
+      - title: <a href='https://github.com/QuillPusher/skills/tree/main/anything-to-html'>Anything to HTML — Simplified Explainers</a>
+      - title: <a href='https://github.com/QuillPusher/skills/tree/main/provenance-html-report'>Provenance Report — Simplified Review of AI-Generated Documents</a>
+      - title: <a href='https://github.com/QuillPusher/skills/tree/main/tldr'>TL;DR — Catch Up on AI Agent Threads</a>    
       
   - title: Open source contributions
     entries:
