@@ -7,11 +7,16 @@ entries:
     entries:
       - title: <a href='https://github.com/QuillPusher/oss-writing-style-guide'>Technical Writing Stlye Guide</a>
 
+  - title: My open source software
+    entries:
+      - title: <a href='https://github.com/QuillPusher/stylebound'>StyleBound — CLI Tool to Standardize UI & Docs Writing</a>
+
   - title: My personal AI agent skills
     entries:
-      - title: <a href='https://github.com/QuillPusher/skills/tree/main/oss-writing-style'>OSS Writing Stlye</a>
-      - title: <a href='https://github.com/QuillPusher/skills/tree/main/anything-to-html'>Anything to HTML</a>
-      - title: <a href='https://github.com/QuillPusher/skills/tree/main/provenance-html-report'>AI Docs Provenance Report</a>
+  - title: <a href='https://github.com/QuillPusher/skills/tree/main/oss-writing-style'>OSS Writing Style — Implement Style Guidelines</a>
+  - title: <a href='https://github.com/QuillPusher/skills/tree/main/anything-to-html'>Anything to HTML — Simplified Explainers</a>
+  - title: <a href='https://github.com/QuillPusher/skills/tree/main/provenance-html-report'>Provenance Report — Simplified Review of AI-Generated Documents</a>
+  - title: <a href='https://github.com/QuillPusher/skills/tree/main/tldr'>TL;DR — Catch Up on AI Agent Threads</a>    
       
   - title: Open source contributions
     entries:
