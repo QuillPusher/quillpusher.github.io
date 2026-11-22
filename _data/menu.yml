@@ -5,7 +5,7 @@ entries:
 
   - title: My personal writing style guide
     entries:
-      - title: <a href='https://github.com/QuillPusher/oss-writing-style-guide'>Technical Writing Stlye Guide</a>
+      - title: <a href='https://github.com/QuillPusher/technical-writing-style-guide'>Technical Writing Stlye Guide</a>
 
   - title: My open source software
     entries:
@@ -13,7 +13,6 @@ entries:
 
   - title: My personal AI agent skills
     entries:
-      - title: <a href='https://github.com/QuillPusher/skills/tree/main/oss-writing-style'>OSS Writing Style — Implement Style Guidelines</a>
       - title: <a href='https://github.com/QuillPusher/skills/tree/main/anything-to-html'>Anything to HTML — Simplified Explainers</a>
       - title: <a href='https://github.com/QuillPusher/skills/tree/main/provenance-html-report'>Provenance Report — Simplified Review of AI-Generated Docs</a>
       - title: <a href='https://github.com/QuillPusher/skills/tree/main/tldr'>TL;DR — Catch Up on AI Agent Threads</a>    
