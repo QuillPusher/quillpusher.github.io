@@ -10,6 +10,7 @@ entries:
   - title: My open source software
     entries:
       - title: <a href='https://github.com/QuillPusher/stylebound'>StyleBound — CLI Tool to Standardize UI & Docs Writing</a>
+      - title: <a href='https://github.com/QuillPusher/offline-computer-use'>Tell Tapp - Offline Computer Use and Accessibility App</a>        
 
   - title: My personal AI agent skills
     entries:
